@@ -3,7 +3,7 @@
 </p>
 
 ## Demo
-[Watch the 2-minute demo](https://youtu.be/dXRIiMcEp8o)
+[Demo Video](https://youtu.be/dXRIiMcEp8o)
 
 *A narrated walkthrough of the site: the announcement banner, product page, and responsive footer.*
 
