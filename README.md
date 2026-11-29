@@ -2,6 +2,11 @@
   <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/b3b2a86d-ad7b-46fc-b922-80624b057a93" />
 </p>
 
+## Demo
+[Watch the 2-minute demo](https://youtu.be/dXRIiMcEp8o)
+
+*A narrated walkthrough of the site: the announcement banner, product page, and responsive footer.*
+
 # Sweet T Bakery Website: Front-End Contributions
 
 An online home for Sweet T Bakery where customers can browse and order, and the
